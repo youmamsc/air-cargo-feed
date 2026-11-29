@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-11-29",
+    "title": "Air Cargo News - 29 November 2026",
+    "filename": "mac-fm-2026-11-29.mp3",
+    "published_at": "2026-11-29T06:08:31.784890+01:00",
+    "description": "Today's air cargo news: Hyderabad airport lifts ULD storage from 33 to 80 with new transfer vehicle; Lodige completes Smart Terminal cargo handling upgrade for Korean Air at Incheon. Cargo hub handling and storage upgrades may ease throughput constraints at key Asian gateways. Copilot: Introducing Autopilot, your personal and proactive agent.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Geneva today: light rain, -1 to 6 degrees, with a 50 percent chance of rain. So, what's on the air-cargo radar? First up, GMR Hyderabad Airport added an Elevated Transfer Vehicle system, raising ULD storage from 33 to 80 units. That extra capacity could ease handling bottlenecks at a growing South Asia hub and support regional freighter throughput. Over in East Asia, Lödige Industries finished a Smart Terminal transformation for Korean Air at Incheon. Upgraded terminal handling might shorten turnaround times and boost capacity utilization on connecting lanes. Good to know. Finally, our tech tip of the day: Microsoft announced Autopilot, a personal and proactive agent. It assists knowledge workers directly in Copilot Chat and Microsoft 365 tools to automate routine tasks. That is all for today!",
+    "sources": [
+      {
+        "title": "Hyderabad airport lifts ULD storage from 33 to 80 with new transfer vehicle",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNFFKeUtfazZfZlI2empwaXp3MXM4NDZBd3ZDZTEwWjM4ck45VTJBRmJDcmhPMjVHSlBfaWt2SDloNzlTd3JtMlBTNy1IajlZSzJhclZWNzFyMVYtOVlQQmRjVS1ZNTZ6eTFJTjNTT0cxVVhsZlNjdk1MVlVEZjVueXpKYTQyRXR0amJsR0VWdkp2d2haU2NrdjN3TEp2eGpIQVFpNjV6ZnA1eWtHbzBueHFSSTVfWU9PS3BpWkFJV3RBc3NBSVhEdHNBOXU1QTZJMDhB?oc=5",
+        "source": "Construction World"
+      },
+      {
+        "title": "Lodige completes Smart Terminal cargo handling upgrade for Korean Air at Incheon",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNEN2NTdVaDZ6V3Y3QnRLaTh4RWxSa0YzdWRRNFU4SjlHNWxTb3R5Ync4QW9SSGhrZmo2WXZ6d1lQQmhjajVRYUVoNnMtSFNjd2MtUWs1UzV1akk3clpISHNyLTJOUmRHODdiZEN6ZE1uN3liS1VRR3NDZC01YUpEbzJjOXcwcEpxUkVwbkhlNzdqTVlQR2hNcjl4VGp4bFJodVNRcGx1SlNiM1dKdkgyM3oyei1pZw?oc=5",
+        "source": "Asian Aviation"
+      }
+    ],
+    "bytes": 885120,
+    "duration_seconds": 55.32
+  },
+  {
     "date": "2026-11-28",
     "title": "Air Cargo News - 28 November 2026",
     "filename": "mac-fm-2026-11-28.mp3",
