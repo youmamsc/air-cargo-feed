@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-11-30",
+    "title": "Air Cargo News - 30 November 2026",
+    "filename": "mac-fm-2026-11-30.mp3",
+    "published_at": "2026-11-30T06:08:40.024281+01:00",
+    "description": "Today's air cargo news: Geopolitical uncertainty reshapes global supply chains, pressuring smaller importers; AI Data Centre Air Cargo: 107,000 Tonnes a Month. Geopolitical disruptions and new high-value cargo segments are reshaping air cargo demand and capacity allocation. Copilot: Creator demo: Copilot agent redlines a Word contract with tracked changes.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Light rain in Geneva today, four to nine degrees. So, what's on the air-cargo radar? Plenty. Geopolitical uncertainty is reshaping supply chains, and smaller importers are feeling the pressure. Tariffs and trade restrictions, so they're reassessing sourcing and absorbing higher landed costs. Which could tighten capacity on affected lanes and push rates up. Worth watching. Meanwhile, AI data centre construction is generating a hundred and seven thousand tonnes a month. A month? Mostly semiconductors and servers, I'd guess. Exactly, high-value cargo shifting toward Asia Pacific to North America lanes. Higher yields, but more capacity needed. Now, a quick Copilot note. A creator builds an agent that applies contract review rules and returns a Word document with tracked changes and comments. Reusable in SharePoint too. Consistent edits, explained. That's MAC FM.",
+    "sources": [
+      {
+        "title": "Geopolitical uncertainty reshapes global supply chains, pressuring smaller importers",
+        "url": "https://aircargoweek.com/geopolitics-reshapes-smaller-importers-pressure/",
+        "source": "Air Cargo Week"
+      },
+      {
+        "title": "AI Data Centre Air Cargo: 107,000 Tonnes a Month",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUVA5c0Jxd3hqZzltM2taVndvcklPMlJPM1BPaXZEM3dTQlZ6RnJSd09pVjA1ajZTQUQxLWxUdndSSmtrT1dRSDFkT1h5djVzeVltZzZJYmFLN0ZiN0t4SmZRTWRHTmJLRXh6VldnRkkxWmRaT2xkeXpfUm5Hd0VTNlAyYzNUWjRn?oc=5",
+        "source": "shattered.io"
+      }
+    ],
+    "bytes": 890880,
+    "duration_seconds": 55.68
+  },
+  {
     "date": "2026-11-29",
     "title": "Air Cargo News - 29 November 2026",
     "filename": "mac-fm-2026-11-29.mp3",
