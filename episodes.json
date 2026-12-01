@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-02",
+    "title": "Air Cargo News - 02 December 2026",
+    "filename": "mac-fm-2026-12-02.mp3",
+    "published_at": "2026-12-02T00:43:12.299640+01:00",
+    "description": "Today's air cargo news: IATA reports global air cargo demand up 4.6 percent in October 2026; Global spot rates rise 5 percent as tech demand pressures constrained capacity; Taiwan tech exports hit record $82.4 billion, straining air cargo capacity. Confirmed October demand growth and rising spot rates point to a tightening global air cargo market driven by technology-sector shipments. Copilot: Copilot Skills 101: What They Are and How to Build Your First One.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Geneva today: foggy, -1 to 7 degrees, with a 0 percent chance of rain. So, what's on the air-cargo radar? IATA reports global air cargo demand rose 4.6 percent year on year in October, with international demand up 5.7 percent. That confirmed volume growth could tighten capacity and support upward pressure on freight rates. Spot rates rose another 5 percent last week, driven by tech shipper demand from Asia Pacific to the US. Taiwan tech exports hit a record 82.4 billion dollars in August, straining long-haul air cargo capacity. Electronics and ICT made up nearly 78 percent of those export orders. On Copilot, a new skill framework uses a single SKILL.md file to keep repetitive task outputs consistent. Workers can build site skills in Copilot in SharePoint to automate routine processes like weekly status reports.",
+    "sources": [
+      {
+        "title": "IATA reports global air cargo demand up 4.6 percent in October 2026",
+        "url": "https://aircargoweek.com/demand-up-nearly-5-percent-for-air-cargo-in-october/",
+        "source": "Air Cargo Week"
+      },
+      {
+        "title": "Global spot rates rise 5 percent as tech demand pressures constrained capacity",
+        "url": "https://aircargoweek.com/transatlantic-rate-rises-help-lift-global-spot-prices/",
+        "source": "Air Cargo Week"
+      },
+      {
+        "title": "Taiwan tech exports hit record $82.4 billion, straining air cargo capacity",
+        "url": "https://aircargoweek.com/taiwans-technology-boom-reshapes-air-cargo-flows/",
+        "source": "Air Cargo Week"
+      }
+    ],
+    "bytes": 888576,
+    "duration_seconds": 55.536
+  },
+  {
     "date": "2026-12-01",
     "title": "Air Cargo News - 01 December 2026",
     "filename": "mac-fm-2026-12-01.mp3",
