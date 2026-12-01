@@ -20,6 +20,17 @@
   <atom:link href="https://raw.githubusercontent.com/youmamsc/air-cargo-feed/main/feed.xml" rel="self" type="application/rss+xml"/>
 
   <item>
+    <title>Air Cargo News - 01 December 2026</title>
+    <description><![CDATA[<p>Today's air cargo news: Mumbai freighter slot suspensions drive up local airfreight rates; Global air cargo demand grows 4.6% year-on-year in October. Global cargo demand continues steady expansion while regional airport infrastructure bottlenecks constrain local freighter supply. Copilot: Excel November 2026 update adds new data analysis features.</p><p><strong>Sources</strong></p><ul><li><a href="https://theloadstar.com/mumbai-airfreight-rates-soar-as-freighters-divert-from-airport-bottlenecks/">Mumbai freighter slot suspensions drive up local airfreight rates</a> — The Loadstar</li><li><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxOTURPQVFPbzhpYW96OE90YzZ0WlI2MTJtbXA0RFYxeFJVUlBmLW9RQkJvV01GUXBRbFVuN0NfTGFkVXBiU3JTbjBSYm5DOTdPeGdzeVBQeGJyM3ZiQWU1NTFENTVkN1F6aFZEODdOT0haSjYzMlMwTGJDbnhNNWNkeG1STUJ2NHN6QnlIbkRJaDFma3BFSmhST3Bn?oc=5">Global air cargo demand grows 4.6% year-on-year in October</a> — Cargo Facts</li></ul>]]></description>
+    <pubDate>Tue, 01 Dec 2026 06:14:10 +0100</pubDate>
+    <guid isPermaLink="true">https://raw.githubusercontent.com/youmamsc/air-cargo-feed/main/episodes/mac-fm-2026-12-01.mp3</guid>
+    <enclosure url="https://raw.githubusercontent.com/youmamsc/air-cargo-feed/main/episodes/mac-fm-2026-12-01.mp3" length="732672" type="audio/mpeg"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/youmamsc/air-cargo-feed/main/cover-v3.png"/>
+    <itunes:duration>46</itunes:duration>
+  </item>
+  <item>
     <title>Air Cargo News - 30 November 2026</title>
     <description><![CDATA[<p>Today's air cargo news: Geopolitical uncertainty reshapes global supply chains, pressuring smaller importers; AI Data Centre Air Cargo: 107,000 Tonnes a Month. Geopolitical disruptions and new high-value cargo segments are reshaping air cargo demand and capacity allocation. Copilot: Creator demo: Copilot agent redlines a Word contract with tracked changes.</p><p><strong>Sources</strong></p><ul><li><a href="https://aircargoweek.com/geopolitics-reshapes-smaller-importers-pressure/">Geopolitical uncertainty reshapes global supply chains, pressuring smaller importers</a> — Air Cargo Week</li><li><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUVA5c0Jxd3hqZzltM2taVndvcklPMlJPM1BPaXZEM3dTQlZ6RnJSd09pVjA1ajZTQUQxLWxUdndSSmtrT1dRSDFkT1h5djVzeVltZzZJYmFLN0ZiN0t4SmZRTWRHTmJLRXh6VldnRkkxWmRaT2xkeXpfUm5Hd0VTNlAyYzNUWjRn?oc=5">AI Data Centre Air Cargo: 107,000 Tonnes a Month</a> — shattered.io</li></ul>]]></description>
     <pubDate>Mon, 30 Nov 2026 06:08:40 +0100</pubDate>

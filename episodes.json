@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-01",
+    "title": "Air Cargo News - 01 December 2026",
+    "filename": "mac-fm-2026-12-01.mp3",
+    "published_at": "2026-12-01T06:14:10.939743+01:00",
+    "description": "Today's air cargo news: Mumbai freighter slot suspensions drive up local airfreight rates; Global air cargo demand grows 4.6% year-on-year in October. Global cargo demand continues steady expansion while regional airport infrastructure bottlenecks constrain local freighter supply. Copilot: Excel November 2026 update adds new data analysis features.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Geneva today: light rain, 4 to 8 degrees. So, what's on the air-cargo radar? Mumbai's main airport is suspending freighter slots for infrastructure upgrades, forcing diversions and pushing local rates up sharply. That main-deck squeeze at a key Indian gateway will ripple spot yields and reroute volume through alternate hubs. Meanwhile, IATA shows global demand grew 4.6% year-on-year in October, keeping a steady baseline ahead of peak winter. Solid volume footing for freighter capacity planning into the busy season. Quick Copilot note: Excel's November update adds new data analysis tools to streamline processing and sharpen reporting. Handy for anyone wrestling with spreadsheets this week. That's your MAC FM brief.",
+    "sources": [
+      {
+        "title": "Mumbai freighter slot suspensions drive up local airfreight rates",
+        "url": "https://theloadstar.com/mumbai-airfreight-rates-soar-as-freighters-divert-from-airport-bottlenecks/",
+        "source": "The Loadstar"
+      },
+      {
+        "title": "Global air cargo demand grows 4.6% year-on-year in October",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTURPQVFPbzhpYW96OE90YzZ0WlI2MTJtbXA0RFYxeFJVUlBmLW9RQkJvV01GUXBRbFVuN0NfTGFkVXBiU3JTbjBSYm5DOTdPeGdzeVBQeGJyM3ZiQWU1NTFENTVkN1F6aFZEODdOT0haSjYzMlMwTGJDbnhNNWNkeG1STUJ2NHN6QnlIbkRJaDFma3BFSmhST3Bn?oc=5",
+        "source": "Cargo Facts"
+      }
+    ],
+    "bytes": 732672,
+    "duration_seconds": 45.792
+  },
+  {
     "date": "2026-11-30",
     "title": "Air Cargo News - 30 November 2026",
     "filename": "mac-fm-2026-11-30.mp3",
