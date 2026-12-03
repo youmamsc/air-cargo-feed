@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-03",
+    "title": "Air Cargo News - 03 December 2026",
+    "filename": "mac-fm-2026-12-03.mp3",
+    "published_at": "2026-12-03T05:50:56.682720+01:00",
+    "description": "Today's air cargo news: IATA: Global air cargo demand rose 4.6% in October 2026; Dimerco warns Taiwan-US AI air cargo boom unlikely to repeat in 2027; Oil prices surge with WTI above $87 and Brent above $96 after Strait of Hormuz attacks. Demand growth persists but faces headwinds from fading tech boom and rising fuel costs. Copilot: Creator demo shows Copilot in SharePoint planning sites before building.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Geneva today: foggy, 2 to 6 degrees, with a 28 percent chance of rain. So, what's on the air-cargo radar? IATA says global demand rose 4.6% year-on-year in October, setting a fresh baseline as tariff pressures build. Right. Meanwhile, Dimerco warns that Taiwan-US AI surge won't repeat in 2027, hinting at a yield shift on that lane. And oil's rallying—WTI above 87, Brent above 96 after Hormuz attacks. Fuel costs up, but maritime risk could push volume our way. Copilot in SharePoint now drafts a site plan—lists, libraries, columns, homepage—as an HTML preview before anything gets built. Handy. You review the structure, tweak columns, then approve. Less rework when content migrates. That's the wrap. Fly safe, everyone.",
+    "sources": [
+      {
+        "title": "IATA: Global air cargo demand rose 4.6% in October 2026",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNndyQkhkVTNtbFJ5czFfS29ldWFpdy1JU0tCOUJQWXFfOWo1eTNiRG9fc19uTDdsMmRyU3VuVUxoSkdYWWp2WjYwSUdOejJaN1Q2aXRuLW5aSV82RzVtcFAxM0pMQTRaeEdnLURsRGhyU0o1OEMwY3VZNXUzTjJIdGY4S1RkQW8wZHAtUnNYMEhfV3Y2OVE?oc=5",
+        "source": "IndexBox"
+      },
+      {
+        "title": "Dimerco warns Taiwan-US AI air cargo boom unlikely to repeat in 2027",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM0M3NDhJcGF0UUk0eXlwWXFweDFBX1Q3UWNzWm5ET09kbGVxOFlZdTd3UGZORW05Y002VERJZXoxdUEyYS16MVNYSnlObUUtN0s3emYxYzNldVpRZjJaZkRNSWo0OFU2Vk1LX2F4X3JhUDFvRm9icjc1SnpMaG4xcU9XR2pjQXJfUktHUUFIWUFFZXlEWHVWM25tZUpiaDdfRVZZOGNDX0J5blJuTEhBZHJjN0tiWTR5NFYzOA?oc=5",
+        "source": "Air Cargo News"
+      },
+      {
+        "title": "Oil prices surge with WTI above $87 and Brent above $96 after Strait of Hormuz attacks",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNmVvLWd5TVlsMTRZVFVEZ1k4ZEszdndxTGg2a2pLcEc4U1k2N1hlakF6eXZOaUY3d1g5YjkxX2pIRUU2bUVkUTVNUjZJclVaS3dvRGZPNURIMVdfMTlIc0gyVnByWElzMjgwXy0xVHU4Tm0wNk8wWjlqc1l4SXJiV3RaTm45bFZQeVZLQjAzdm00VVlzNDZRTkF3TjhMcXpSaEJONElkQXpEZ1NUSzJKSS0tRWE4WWdJbXFlNU5iSGMxTlVCV0E?oc=5",
+        "source": "EnergyNow"
+      }
+    ],
+    "bytes": 812544,
+    "duration_seconds": 50.784
+  },
+  {
     "date": "2026-12-02",
     "title": "Air Cargo News - 02 December 2026",
     "filename": "mac-fm-2026-12-02.mp3",
