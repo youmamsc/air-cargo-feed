@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-04",
+    "title": "Air Cargo News - 04 December 2026",
+    "filename": "mac-fm-2026-12-04.mp3",
+    "published_at": "2026-12-04T06:11:11.886718+01:00",
+    "description": "Today's air cargo news: Airforwarders Association warns new US import rule is unworkable; Cathay Cargo begins first scheduled freighter service to Wuhan; New US tariff proposals threaten to redirect transpacific air trade lanes. Regulatory changes in the US and new freighter capacity in Asia are reshaping trade flows and capacity dynamics. Copilot: Teams files auto-populate SharePoint metadata on drag-and-drop.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Geneva today: foggy, 3 to 6 degrees, with a 5 percent chance of rain. So, what's on the air-cargo radar? The Airforwarders Association is warning that a new US import rule is unworkable and wants the deadline extended. That could disrupt Delivered Duty Paid shipments and raise compliance costs into the US. Meanwhile, Cathay Cargo has launched its first scheduled freighter service to Wuhan. Operated by Air Hong Kong with an Airbus A330 freighter, adding capacity on that China lane. And new US tariff proposals could redirect transpacific air trade lanes again. That might shift demand patterns and freight rates across Asia-Pacific routes. On Copilot, Teams files dragged into channels now auto-populate SharePoint metadata like client and document type. That means faster Copilot-filtered reports and searches without manual tagging.",
+    "sources": [
+      {
+        "title": "Airforwarders Association warns new US import rule is unworkable",
+        "url": "https://aircargoweek.com/airforwarders-association-warns-new-import-rule-is-unworkable/",
+        "source": "Air Cargo Week"
+      },
+      {
+        "title": "Cathay Cargo begins first scheduled freighter service to Wuhan",
+        "url": "https://aircargoweek.com/cathay-cargo-begins-first-scheduled-freighter-to-wuhan-tianhe-international-airport/",
+        "source": "Air Cargo Week"
+      },
+      {
+        "title": "New US tariff proposals threaten to redirect transpacific air trade lanes",
+        "url": "https://aircargoweek.com/tariffs-tariffs-and-more-tariffs-will-air-trade-lanes-be-redirected-again/",
+        "source": "Air Cargo Week"
+      }
+    ],
+    "bytes": 834816,
+    "duration_seconds": 52.176
+  },
+  {
     "date": "2026-12-03",
     "title": "Air Cargo News - 03 December 2026",
     "filename": "mac-fm-2026-12-03.mp3",
