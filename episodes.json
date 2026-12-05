@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-05",
+    "title": "Air Cargo News - 05 December 2026",
+    "filename": "mac-fm-2026-12-05.mp3",
+    "published_at": "2026-12-05T06:08:25.831208+01:00",
+    "description": "Today's air cargo news: AI hardware overtakes e-commerce as air freight growth driver, faces US export curbs; Cargolux loses ground in China; Italy's Poste Air Cargo wet leases E190 freighter. Capacity and high-yield tech-cargo dynamics are shifting across major lanes as export controls and competitive moves reshape freighter demand. Copilot: Copilot in SharePoint receives December 2026 update.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Geneva today: cloudy, 3 to 6 degrees, dry. So, what's on the air-cargo radar? AI hardware has overtaken e-commerce as air cargo's main growth source. Though Nvidia is reportedly halting server shipments to four South-east Asian markets, with data-centre financing on hold. So high-yield tech volumes on Asia-Pacific lanes could soften. Worth watching rates and capacity. Meanwhile, Cargolux is losing ground in China. A competitor ceding share there could shift rate structures and route economics. And Italy's Poste Air Cargo has wet-leased an E190 freighter. Added niche capacity in Europe might marginally ease belly-freighter substitution pressure. Quick Copilot note: SharePoint now generates meeting notes from document libraries, via Copilot Chat.",
+    "sources": [
+      {
+        "title": "AI hardware overtakes e-commerce as air freight growth driver, faces US export curbs",
+        "url": "https://theloadstar.com/air-freights-new-engine-has-a-washington-problem/",
+        "source": "The Loadstar"
+      },
+      {
+        "title": "Cargolux loses ground in China",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSnNzZ1I2R1d3bXhCMV8xVlpxUV9GRGNBVHdDSDJFcjJyYy0yZGtndFFCRzJGYnRmTXJPLWJLZjdVNXlyV3pSTENKODR5Y2FkSi1UbW9pSWczc0s2TUVUUGFEWHVsY1hyMS1DZzA4VWdqVVpwcjgtS2hhX0F4VkdrZ1MxN1hZNUk?oc=5",
+        "source": "Luxembourg Times"
+      },
+      {
+        "title": "Italy's Poste Air Cargo wet leases E190 freighter",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMGFNMElWaWJlMUVPOTdEYWJ2ZC1EY0hjdms5c0JvQ0RUSDN5QnlsaXdkRTNxQWNxOGhQWDVMQ1BmV0NhMk45bFNFNUpTNnZVUktOT3FZYkNpS2VOQjJTcUxCejRPRFhDZXgyeGJFR2tYQzlTOEk1d3RsRVhyY2d3LXJOVl9WN29JdUtuUFV4clQ3dw?oc=5",
+        "source": "ch-aviation"
+      }
+    ],
+    "bytes": 757248,
+    "duration_seconds": 47.328
+  },
+  {
     "date": "2026-12-04",
     "title": "Air Cargo News - 04 December 2026",
     "filename": "mac-fm-2026-12-04.mp3",
