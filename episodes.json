@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-06",
+    "title": "Air Cargo News - 06 December 2026",
+    "filename": "mac-fm-2026-12-06.mp3",
+    "published_at": "2026-12-06T06:08:48.179402+01:00",
+    "description": "Today's air cargo news: Nine airlines suspend freighter ops at Navi Mumbai amid delays; Cathay Cargo launches scheduled freighter service to Wuhan; Vietnam proposes lowering tax-free threshold for low-value imports. Operational bottlenecks at key hubs and regulatory shifts in Southeast Asia are reshaping capacity availability and trade-flow economics for air cargo. Copilot: Use plugins to bring more capabilities to Copilot in Excel.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Geneva today: light rain, 3 to 5 degrees, with a 0 percent chance of rain. So, what's on the air-cargo radar? Nine airlines have suspended freighter operations at Navi Mumbai airport due to persistent cargo delays. That's a real bottleneck at a major Indian gateway. Meanwhile, Cathay Cargo has launched its first scheduled freighter service to Wuhan, operated by Air Hong Kong on an A330F. Interesting. That adds dedicated maindeck capacity on a growing China trade lane. Vietnam has proposed lowering the tax-free threshold for low-value imported goods. If enacted, that could increase landed costs for cross-border e-commerce parcels. On Copilot, Microsoft added plugin support to Copilot in Excel to extend its functionality. You can now connect external data sources and automation tools directly in Excel to streamline analysis and reporting.",
+    "sources": [
+      {
+        "title": "Nine airlines suspend freighter ops at Navi Mumbai amid delays",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdjRDbTNmZGlXVG9rZ3Nia3FVd1JIVjRReGJnOE1pUk5SQU4tM2hBbzVMNzJ1a1ZwenN2bWRKaGJ4cDBGeHF2WVdRbXE4SUtaUlRDMGw5Rm1oTTgwNVpMUE5VamM5Uklnek5Jb1ZheFptXzhJTVZnelZZZmw5R3dDaWIyRkstc0RMXzdnVVlQcDBKOFJsWEE3Z3lzdllOVlVQWTZJVjloanU2ZWNVbkp4aTBDVHZmVkdjZjVIN254N3E3NnlRelExUGF0Z1dCOEdL?oc=5",
+        "source": "PropNewsTime"
+      },
+      {
+        "title": "Cathay Cargo launches scheduled freighter service to Wuhan",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN29VWVNKeEpDN3U0NDRqcU9jeTN0VHF0bXlhUXg4UWMtSjlpaUdDMkNNaU5JbWNHcnJCa0V4amQ2alE5UC04LUlYeWFYdEJrVGJJeGV2bkhoLW5mTF9UTDJ4ODJzOUN3bXdfZ0Y5eTFNSHhtMElLcmJYSkxLY1RkZlR3dWh2ZkFjdHhSM1FrdVR6ODVLTFhhWVl4cE9zT0dXclE?oc=5",
+        "source": "The Bangladesh Monitor"
+      },
+      {
+        "title": "Vietnam proposes lowering tax-free threshold for low-value imports",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHlWUnlIa21ZcXQ5QUk5R3Z5bGJLRkI0ZHVieUdOZi12U1FBOW9vRzlqQ2xpZmtLd3pFYVR1TlM3RENYdkdwYlhvaGJSU2RxV3pXV2pDYUNnR3BMYllxRlJLdEVUMHFNNFlJb00tV04xQzN4TnlnN19kR05tT3BWN1ppcGVTMGF4SFdmdUllOXVsQUZT?oc=5",
+        "source": "Vietnam.vn"
+      }
+    ],
+    "bytes": 916608,
+    "duration_seconds": 57.288
+  },
+  {
     "date": "2026-12-05",
     "title": "Air Cargo News - 05 December 2026",
     "filename": "mac-fm-2026-12-05.mp3",
