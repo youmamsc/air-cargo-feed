@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-07",
+    "title": "Air Cargo News - 07 December 2026",
+    "filename": "mac-fm-2026-12-07.mp3",
+    "published_at": "2026-12-07T06:08:36.000848+01:00",
+    "description": "Today's air cargo news: FedEx accelerates Boeing 777 Freighter fleet expansion; Asia-Pacific US spot rates hold high on tech demand; Cathay Group launches first freighter service to Wuhan. High rates on tech lanes and fleet expansions signal sustained demand-capacity tension shaping air cargo markets. Copilot: SharePoint Agent Chat web part brings Copilot agents to SharePoint pages in preview.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Geneva today: light rain, 2 to 4 degrees, with a 0 percent chance of rain. So, what's on the air-cargo radar? FedEx is buying up Boeing cargo jets to grow its dedicated freighter fleet. That directly expands global freighter capacity and could shift lane economics. Asia-Pacific spot rates to the US are staying high on tech demand. Sounds like sustained yield pressure on those key lanes. Cathay Group just launched its first scheduled freighter service to Wuhan. Adds dedicated capacity on a new China lane. Quick Copilot update: a new SharePoint Agent Chat web part lets editors embed Copilot agents directly on pages. Team members can chat with relevant agents without leaving the site.",
+    "sources": [
+      {
+        "title": "FedEx accelerates Boeing 777 Freighter fleet expansion",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdzFKNGlnMFdWNi1GZUFjYi1jemtOQnZIZEhGNkM5Nlpoc3ZTUHp0WGg2NWFLd2hCVUJ5MExqeXh1RlR2QUE3MkQ1UE1DX0F0WGhsS0xaRE5wLUw5QzNhVnhuVXhVSHVVSmFuN3g1VlhmaGcySHRjeEVWMEFfOXZIMG55VWhYQQ?oc=5",
+        "source": "SlashGear"
+      },
+      {
+        "title": "Asia-Pacific US spot rates hold high on tech demand",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdVBRVVVmekZobHJwV0toc2JjSVlfeHpLZTh6RlFxSjNmSzlDaFJUdWUxd3JtNExjRk1Bc3pRd0M3WDg3WGhLaXVRZmlzZElUM0hrRmtxRmFTV2IzdUN5bG0yNlh0N1B4bFdSQWI3RE1maG5nMU51LThnRUwwZ1FGa294M2tBdVpDVUw1d0JKUzA0UXBMdVNRM0Zn?oc=5",
+        "source": "digitimes"
+      },
+      {
+        "title": "Cathay Group launches first freighter service to Wuhan",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNd3NlTEl3X05EU0c2OHYxWDRZU1V4Q2hFVlVabEpaYllreDFUTXQ1MjhlSkVOSnJKYUNoOTVucEJfaXNtWXE1cjItRHBrNkV6UV8tdDhRazN3X2hCbUhxM2ZzQUVxZ1pTT0w4R19MQ0tYRUN5RjltSlNDb2ZLUHpDa1M2MjNsS2ZualVpMHhTelhFZXAxd2FucEJqeW84VHU3anJ2bTk4SWNxUC0tSDN6NFlHaVA5cHB4WEhLeFlBeWZ2cXhsU2lsaVRUTEI1QVdrZDgyZ2xIUE5LelhQSkJzTU5mQQ?oc=5",
+        "source": "Great Travel Philippines"
+      }
+    ],
+    "bytes": 698880,
+    "duration_seconds": 43.68
+  },
+  {
     "date": "2026-12-06",
     "title": "Air Cargo News - 06 December 2026",
     "filename": "mac-fm-2026-12-06.mp3",
