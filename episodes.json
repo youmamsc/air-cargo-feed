@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-08",
+    "title": "Air Cargo News - 08 December 2026",
+    "filename": "mac-fm-2026-12-08.mp3",
+    "published_at": "2026-12-08T06:38:24.141297+01:00",
+    "description": "Today's air cargo news: Global airfreight spot rates jump 11% MoM to $4.06/kg in November on AI-driven demand; Global airfreight demand growth cools to 3% YoY in November, signaling potential 2027 rate correction; ASL Airlines triples operating profit with 4.6% volume and 6% revenue growth, handles Amazon Prime Air in Europe. November data reveals a diverging market: rates surging on transpacific capacity scarcity from AI hardware demand while global volume growth slows, creating uncertainty for 2027 contract pricing. Copilot: Creator demonstrates Copilot agents calling other agents in Agent Builder.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Geneva today: foggy, 1 to 4 degrees, with a 0 percent chance of rain. So, what's on the air-cargo radar? Spot rates jumped 11% month-on-month to $4.06 per kg in November. WorldACD says AI infrastructure demand is keeping transpacific capacity tight. Yet Xeneta shows volume growth cooled to just 3% year-on-year in a traditional peak month. Analysts see leverage shifting to shippers for 2027 contracts. That tension is real. Meanwhile, ASL Airlines tripled operating profit with nearly 5% volume growth, handling Amazon Prime Air across Europe. A dedicated freighter win on the express side. On the tech front, Copilot agents in Agent Builder can now call other agents. A parent agent routes tasks to specialist children and returns one combined answer. No more picking which bot to ask. Handy for complex workflows. That’s the scan for today. Fly safe.",
+    "sources": [
+      {
+        "title": "Global airfreight spot rates jump 11% MoM to $4.06/kg in November on AI-driven demand",
+        "url": "https://theloadstar.com/hi-tech-still-soaking-up-airfreight-capacity-ahead-of-supply-demand-imbalance/",
+        "source": "The Loadstar"
+      },
+      {
+        "title": "Global airfreight demand growth cools to 3% YoY in November, signaling potential 2027 rate correction",
+        "url": "https://aircargoweek.com/lower-global-airfreight-growth-in-november-could-signal-weakening-market/",
+        "source": "Air Cargo Week"
+      },
+      {
+        "title": "ASL Airlines triples operating profit with 4.6% volume and 6% revenue growth, handles Amazon Prime Air in Europe",
+        "url": "https://aircargoweek.com/asl-eyes-tailwinds-as-operating-profit-fortunes-turn-around/",
+        "source": "Air Cargo Week"
+      }
+    ],
+    "bytes": 935808,
+    "duration_seconds": 58.488
+  },
+  {
     "date": "2026-12-07",
     "title": "Air Cargo News - 07 December 2026",
     "filename": "mac-fm-2026-12-07.mp3",
