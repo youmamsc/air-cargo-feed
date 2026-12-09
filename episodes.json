@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "Air Cargo News - 09 December 2026",
+    "filename": "mac-fm-2026-12-09.mp3",
+    "published_at": "2026-12-09T06:08:54.626215+01:00",
+    "description": "Today's air cargo news: IATA: 73.3M extra km flown to avoid Middle East airspace since Feb; November airfreight rates rose 2% MoM as volume growth slowed; AerCap to lease two 777-300ERSFs to Korean Air for fall 2027 delivery. Geopolitical rerouting and seasonal rate strength are tightening effective capacity while new freighter orders signal future supply growth. Copilot: Microsoft Support explains how to add content to Copilot Chat prompts.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Geneva today: light rain, 1 to 4 degrees, with a 100 percent chance of rain. So, what's on the air-cargo radar? IATA says airlines flew 73 million extra kilometers avoiding Middle East airspace since February. That eats freighter capacity and burns more fuel per trip. Upward pressure on yields. November rates rose two percent month-on-month while volume growth slowed. Demand-capacity imbalance holding firm. Could sustain yields into 2027 talks. AerCap leased two 777-300ERSFs to Korean Air for fall 2027 delivery. Extra widebody lift on Asia-Pacific lanes may ease tightness once they arrive. Copilot tip: Microsoft Support shows how to attach files and context to chat prompts for better answers. Handy for quicker, sharper responses. That's your MAC FM briefing.",
+    "sources": [
+      {
+        "title": "IATA: 73.3M extra km flown to avoid Middle East airspace since Feb",
+        "url": "https://aircargoweek.com/over-70-million-additional-kilometers-flown-to-avoid-middle-east-airspace-disruption/",
+        "source": "Air Cargo Week"
+      },
+      {
+        "title": "November airfreight rates rose 2% MoM as volume growth slowed",
+        "url": "https://aircargoweek.com/november-rate-uplift-as-volume-growth-slows/",
+        "source": "Air Cargo Week"
+      },
+      {
+        "title": "AerCap to lease two 777-300ERSFs to Korean Air for fall 2027 delivery",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONjRROFlOeUtEN3BmY3NJT0Z0dkZlOW5sR0R1T0k0eEVzMWVoOHh2ekNZTTY0RXNoWGJvMERQalNsUDEtd01sZnRKNzBVd1RjN09EbEd4WlhrcWM4R2M5OGJhWHdmTkVQX3BKMHJLSWtuSGJEY1EtMGVsd2JQWWl6UVFOUlRjRkU0eWl0dnlqUGxpMVBZVHVHcFN1SUY?oc=5",
+        "source": "Cargo Facts"
+      }
+    ],
+    "bytes": 863232,
+    "duration_seconds": 53.952
+  },
+  {
     "date": "2026-12-08",
     "title": "Air Cargo News - 08 December 2026",
     "filename": "mac-fm-2026-12-08.mp3",
