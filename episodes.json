@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-10",
+    "title": "Air Cargo News - 10 December 2026",
+    "filename": "mac-fm-2026-12-10.mp3",
+    "published_at": "2026-12-10T06:08:16.504082+01:00",
+    "description": "Today's air cargo news: US urges more oil tankers through Strait of Hormuz despite Iran attacks; EU small-parcel rule change threatens Liège Airport cargo role; New US import rules for 2027 could affect e-commerce inventory shipments. Geopolitical fuel risk and tightening e-commerce parcel rules are the dominant themes that could reshape air-cargo costs and volumes. Copilot: Microsoft Community Hub post describes building custom data types in the Excel grid.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Rainy one in Geneva today, four to ten degrees. So, what's on the air-cargo radar? The US is urging shipowners to send more oil tankers through the Strait of Hormuz despite ongoing Iran attacks. That could push fuel prices up and shift some trade to air cargo. EU small-parcel rule changes are threatening Liège Airport's cargo role. That might reduce e-commerce volumes through a major European hub. New US import rules for 2027 could affect how e-commerce brands ship inventory. That may raise compliance and planning costs for forwarders. On Copilot, Microsoft explains how to build custom data types right in the Excel grid. Handy for structuring recurring business info without leaving the spreadsheet.",
+    "sources": [
+      {
+        "title": "US urges more oil tankers through Strait of Hormuz despite Iran attacks",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOR05TT3IzcVQ0cm1hSWhjWGQtWWthekhoN25JSDBVVHpSV0FpQlRURDhDcFdsNndLYm1RRmxDR1VleFZyWlQzSWVXanpyVVplTnlNU0dmaGVHM0M2dW1Oel92NjRFMXZJUUVib3V6b3QxMXotVTFfOXhiOE93TTU5T3RQMndNTENUTi1CR3RpZVFvU01hLTEwSW1OTkhxYXlyQjRCMWwyYzloamEtdTV3YWp0Ui14Mkd6U29WS2h4LTZSRzNvOWxVS0ZORUw1T2M1ZmhaVGdUU0R2X21RbjZENnN1b1huYXliNXY0dmp1cFQ3ODZoak9KMDRIYmrSAYICQVVfeXFMUEQtNExjdm5rQ3M0ZXJZc09mZHJ4Q1ZYRnpWNENIc0taa1gzN2owX3ZxbThhVFB5dDVyU1pSZnRrYlBVOHR4M3o2Y0Q0dUJqNzBNN2g5NFd5SXQzd1lfZk1IT1RjODFJLUF2a21HcWtXQnB2NXVWb3NzWVUyY2NmTzU2bDhSQm5iNGtQOGd3MzRocklRWFhnNTI2NkR3Y1NnV1I4SXk1djQwdkVUR0tzSFZIcGFlZG1iMm92U0ZiYk5zTFdzUkk4VHZvWk9BdlYtZ3c5WEc4YlFaZ1h4XzZWWkpuQXdvZlpJVkoyaHdOYW9aRjdqczlnOWJYT2ZVVzV1cWxB?oc=5",
+        "source": "Hindustan Times"
+      },
+      {
+        "title": "EU small-parcel rule change threatens Liège Airport cargo role",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTzhDSktDY3paYm5Da2VBdS1ydTNXSkRiNWw1VzZEWUcwX0NhOUxnVDZxUkZlLTNJeHp6N2o1NzhZVUZZWWIxS0tqYmhyd09nLUhsNGpuMG9RU3RqX2NNV2xTcDdrMTVETklGSHUzNlc5ZjI4YVRSUDdTdHBDNWlFWWhTZXoxdHBHdlFvUkJjamJoZDZxYU1yc3VPS1RtWEs5Z19TLXZzOEIwV0RHUnJUag?oc=5",
+        "source": "The Brussels Times"
+      },
+      {
+        "title": "New US import rules for 2027 could affect e-commerce inventory shipments",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZDg5QUQzNUd5ZTAtaDd1NmljMThXakczbmVzLXFIaGVHZHRtT3FQbXNISjBkdTZ2UlJQNHgzQW9jaW1TLTJLNFotbElLNVE3VjFTTWNCX0htLWxSNnlqWVRQZlhoSy1oNFFTTVVMVld1RXNXU3NKcG1nY2dqanIweFBjZGh1eVI3VlRFSTlIS3hoTkhzbnpSOWNFcE1ZN3NIeks5a2ctLUNrcWxaTDFkTDhVQWdvUWJSQ25vdjVpdWtES0M1TkE?oc=5",
+        "source": "Hawaii Tribune-Herald"
+      }
+    ],
+    "bytes": 702720,
+    "duration_seconds": 43.92
+  },
+  {
     "date": "2026-12-09",
     "title": "Air Cargo News - 09 December 2026",
     "filename": "mac-fm-2026-12-09.mp3",
