@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "Air Cargo News - 11 December 2026",
+    "filename": "mac-fm-2026-12-11.mp3",
+    "published_at": "2026-12-11T06:38:05.365787+01:00",
+    "description": "Today's air cargo news: Global airfreight demand growth slows to 3% YoY in November; Analysts forecast 5-10% airfreight rate decline in 2027 as capacity outpaces demand; US CBP tightens importer verification rules effective 5 January 2027. Demand growth is decelerating while capacity expands, prompting rate decline forecasts and highlighting rising regulatory compliance costs for key inbound lanes. Copilot: Microsoft Copilot Connectors Update published for November 2026 on Microsoft Community Hub.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Geneva today: light showers, 5 to 9 degrees, with a 100 percent chance of rain. So, what's on the air-cargo radar? First, global airfreight demand growth slowed to 3% YoY in November, down from 6% in October, with capacity flat for a second month. That sharp deceleration could ease rate pressure and signal an inflection point for 2027 planning. Analysts forecast 5-10% airfreight rate decline in 2027 as Gulf carrier capacity outpaces demand recovery. US CBP tightens importer verification rules January 5, 2027, requiring CTPAT validation or broker appointment. That raises compliance costs and may slow US clearance times for e-commerce and general cargo. Microsoft Copilot Connectors Update published November 2026 lets knowledge workers track external data connections across Microsoft 365 tools.",
+    "sources": [
+      {
+        "title": "Global airfreight demand growth slows to 3% YoY in November",
+        "url": "https://aircargoweek.com/lower-growth-first-sign-weakening-market/",
+        "source": "Air Cargo Week"
+      },
+      {
+        "title": "Analysts forecast 5-10% airfreight rate decline in 2027 as capacity outpaces demand",
+        "url": "https://theloadstar.com/prepare-for-air-cargo-volatility-as-black-swans-become-grey-swans/",
+        "source": "The Loadstar"
+      },
+      {
+        "title": "US CBP tightens importer verification rules effective 5 January 2027",
+        "url": "https://aircargoweek.com/ai-can-produce-the-quote-who-stands-behind-the-promise/",
+        "source": "Air Cargo Week"
+      }
+    ],
+    "bytes": 866688,
+    "duration_seconds": 54.168
+  },
+  {
     "date": "2026-12-10",
     "title": "Air Cargo News - 10 December 2026",
     "filename": "mac-fm-2026-12-10.mp3",
