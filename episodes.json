@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "Air Cargo News - 12 December 2026",
+    "filename": "mac-fm-2026-12-12.mp3",
+    "published_at": "2026-12-12T06:08:21.822148+01:00",
+    "description": "Today's air cargo news: IATA forecasts air cargo demand growth slowing to 3.1% in 2027; India expands air cargo transhipment network for faster trade; FedEx seeks to increase Hong Kong-Philippines freighter flights. IATA's demand growth forecast, India's transhipment expansion, and FedEx's capacity adjustment on the Hong Kong-Philippines route collectively signal a period of measured growth, structural routing shifts, and integrator network optimization across key trade lanes. Copilot: Microsoft Learn publishes guidance on analyzing email folders with a date range using Copilot.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Happy birthday to Cristian! Geneva today: foggy, -1 to 6 degrees, with a 0 percent chance of rain. So, what's on the air-cargo radar? IATA forecasts air cargo demand growth slowing to 3.1 percent in 2027. That's a clear signal for capacity planning and rate-setting. India is expanding its air cargo transhipment network for faster, more competitive trade. New routing options could reshape South Asia's cargo flows. FedEx seeks to increase Hong Kong-Philippines freighter flights. That signals network capacity adjustments on a key intra-Asia lane. On Copilot, Microsoft Learn published guidance on analyzing email folders with a date range. Useful for filtering and reviewing messages within specific timeframes in Outlook.",
+    "sources": [
+      {
+        "title": "IATA forecasts air cargo demand growth slowing to 3.1% in 2027",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLXVCdGZnOHRXamktVjUyUDJneXdtNHV2WWQ5M1RVR2xaVEthbG5NV3ROb21FRF9NMmFOTlFCYmJMbHpqUV9ta29kVXp2ck03aDdsa1BCNWVWYzFNZDJQMHFnOHFnQ3ctdV9nTmotRnZCMnRuR3pNV1FnVVc2SnJBdHgzY2R1SUNtODgtYk84ODJyUmsyLVZVVFNZODVtWnFpWXM1anotdDhzdVo4V1lVZHNJdE00Z0Js?oc=5",
+        "source": "WWD"
+      },
+      {
+        "title": "India expands air cargo transhipment network for faster trade",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeURzQTkyRXZDWTZvN2VCQTBaNE81OXpicE91TzNHWGRldkF5cmZfRU41RzlBVmJ4VXlleDRqY2pOeWt6SU5TNXN1dUQ2V2l1NWtRbWtMODU5N19uVnZ0YTFKcVdZMkt4X3JGUThqcWlCZ2FGdlRsdWpMR3hZNjZqYWxRRjhJLXo4VExRbVhHYzdXVDd6akNRVFdDU3lMZHRkVzVUdWVqakkzV3NGTEE?oc=5",
+        "source": "DD News"
+      },
+      {
+        "title": "FedEx seeks to increase Hong Kong-Philippines freighter flights",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdmFSMkxtZUJrNm5JN1hFMlYzOHRtMVpFX2dyMk01b0hJQnB3OWw3elBNR20tQk4yVGNaa0VfemhBcHdnWTZGN2NLSW5XQVlmTzZtemtjSjBiX21fTUJMZGxhVy1jN1VyMm1QSjdwWjhzeXRjM1pna3ZhSkFiZzVsblV3VGRJUEdPWVhaSDRrcHctZVA3MEhPdzZKLXF6cjQ4VkNBTm5RZFVqb0FGeFNLQ1hnQlBYRzZDR01oRQ?oc=5",
+        "source": "Air Cargo News"
+      }
+    ],
+    "bytes": 743040,
+    "duration_seconds": 46.44
+  },
+  {
     "date": "2026-12-11",
     "title": "Air Cargo News - 11 December 2026",
     "filename": "mac-fm-2026-12-11.mp3",
