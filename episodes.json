@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-13",
+    "title": "Air Cargo News - 13 December 2026",
+    "filename": "mac-fm-2026-12-13.mp3",
+    "published_at": "2026-12-13T06:08:19.304757+01:00",
+    "description": "Today's air cargo news: WorldACD: Air cargo spot rates and tonnages rise, YoY volume growth slows; Africa Air Freight Rates Remain 20% Above 2025 Levels; Zeal Global Launches Dedicated Nairobi–Muscat B767 Freighter Service. Rising air cargo rates and new capacity deployments on key trade lanes are emerging as demand-supply imbalances persist. Copilot: Creator tests sensitivity labels against Microsoft 365 Copilot, ChatGPT, and Claude access to a labeled Word document.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Geneva today: light showers, -1 to 7 degrees, with a 98 percent chance of rain. So, what's on the air-cargo radar? WorldACD reports air cargo spot rates and tonnages are edging upward while year-over-year volume growth fades, showing a demand-capacity imbalance that could sustain higher freight rates. Africa air freight rates remain 20% above 2025 levels, reflecting supply constraints and geopolitical risks that may limit volume growth. Zeal Global launched a dedicated Nairobi–Muscat B767 freighter service, adding 40 tonnes of capacity on the East Africa–Gulf corridor. Copilot tests show a Highly Confidential Word document remains inaccessible to AI tools due to sensitivity labels blocking copy rights.",
+    "sources": [
+      {
+        "title": "WorldACD: Air cargo spot rates and tonnages rise, YoY volume growth slows",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQzZkRklDNnY4WFQ1dkViMElWRmx6YnBtUExUV2lGeFN4Vjl0SE53dDVZZUFuNkVwbFlRZUZMQTBvRlhsUXlYVldqVzV6RzY5bVgwSHZFUG8xUWpHaHItdjh4VXJNbmxNaVJiU01DQUsyT1YtY2FTT1VPRjV4a1FaSmoxZU9EWGxYejgtYU0xdmRPYVQzTW8yaU1HRV92TDF6RXRQT3dQRUdtaU42VUJ0VEMyczQ?oc=5",
+        "source": "Asian Aviation"
+      },
+      {
+        "title": "Africa Air Freight Rates Remain 20% Above 2025 Levels",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVUNtalVldVl6MU9JdXFSWGdnY1pmQ3VuY2FKSGxKS0o5QkhZNXVOZ0tLTm85NWNhczNsN3JVX2U2QVRYbjZ0SnBlbm9RclMtWFlsUURpQUpvZ3otNDZIT1VZUk0wOEo4NXlWeE1xdEFhbHBXSW0tb0g2Ym5lVW5QUnZpa2xTQzY5?oc=5",
+        "source": "Wisevoter"
+      },
+      {
+        "title": "Zeal Global Launches Dedicated Nairobi–Muscat B767 Freighter Service",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcjFXUHpPdmowWWNzNXkxeEZEQ05QX3ExcEJLUEh6TGNJRjVId20tcWNWcVhKMy0xTDRNdnVwWUVvN2dmWUZwOElpLXl2dU5qUklQSURiVDlsMHhMN3NxRm5yZjlSdW5ERVdWZ1VMYWhvTFRpb3hkaGdZc05oOEtiY1ZSWW9GcEllcF9qU050QkIxMGFtQWpUMktEeUNfM1NJMmRmSnNMVnNvdnBNOEVJV0diWVpmeFExdFZ5LWEySVdXSGQwektUaXpLRzZ4R1gydEFmTHljbEhqcmFRX0pEYTdiWFN3eTRRZVFN?oc=5",
+        "source": "The Blunt Times"
+      }
+    ],
+    "bytes": 729984,
+    "duration_seconds": 45.624
+  },
+  {
     "date": "2026-12-12",
     "title": "Air Cargo News - 12 December 2026",
     "filename": "mac-fm-2026-12-12.mp3",
