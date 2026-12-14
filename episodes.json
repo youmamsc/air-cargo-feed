@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-15",
+    "title": "Air Cargo News - 15 December 2026",
+    "filename": "mac-fm-2026-12-15.mp3",
+    "published_at": "2026-12-15T00:15:02.193943+01:00",
+    "description": "Today's air cargo news: Boeing 777X engine fix fails test, delaying 777-9 freighter entry; My Freighter to acquire five Boeing 777-8 Freighters, adding Central Asia-Europe capacity; USTR delays Mexican excess capacity tariffs, supporting trade flows. Geopolitical and regulatory developments are influencing air cargo capacity and trade flows, with operational impacts emerging from Boeing's 777X delays and new freighter commitments. Copilot: Declarative Agent (M365 Copilot) tool prompts intermittently stop triggering for 1-2 days.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Happy birthday to Oscar! Geneva today: foggy, 4 to 10 degrees, with a 0 percent chance of rain. So, what's on the air-cargo radar? Boeing's 777X engine fix failed testing, pushing the 777-9 freighter entry from 2027 into 2028. That tightens freighter capacity on key Asia-Pacific lanes, likely supporting higher rates and load factors. Meanwhile, My Freighter is adding five 777-8 Freighters on Central Asia–Europe routes. New capacity there could ease constraints and moderate rate growth on those lanes. And USTR held off on Mexican excess capacity tariffs, keeping trade flows stable. Avoiding those tariffs prevents potential rate disruptions and supports consistent volumes. Quick Copilot note: Declarative Agent write-tool prompts intermittently stop triggering tool selection for one to two days before recovering. So expect temporary delays in task automation across Copilot Chat, Teams, Outlook, or SharePoint.",
+    "sources": [
+      {
+        "title": "Boeing 777X engine fix fails test, delaying 777-9 freighter entry",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUdENXQ204ckkyZGZ5X1l1a1NaelZQWFdFYlFsOWg5Slg1d21LU2xUX09nb2x1RVc2M1BLNzBPSTUtUmptOGNja0xXQmNkVVctZjV1eDNBZEpYckFFY3FGcHBHc0Y4QV9NeTFSUDZYdC1GZWM5eHI1MUlQbw?oc=5",
+        "source": "Air Cargo Week"
+      },
+      {
+        "title": "My Freighter to acquire five Boeing 777-8 Freighters, adding Central Asia-Europe capacity",
+        "url": "https://aircargoweek.com/boeing-shares-fall-777x-engine-fix-fails-test/",
+        "source": "Air Cargo Week"
+      },
+      {
+        "title": "USTR delays Mexican excess capacity tariffs, supporting trade flows",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSTVyNENkX2p0ZmM5Tkx4a1JqNFc5MlVVb1M1YUFvT2tQbVlFZTNmMl95U1RUSzREcktVS2xuOTVsYWUxb2NwZHJ0dXFIZlNCbXBMQTUxNE14VlhCNHFYZlZxQVBWY3RHZ3BTWHNRQXR4OGNvazkxbi1UMjBRT2VFcUxLVlFGcHJ0cE9nZGxOQUpnSDRpUXE2adIBVkFVX3lxTE9QLU5FTndXQzY3LTR1UHI5ZVhLZ0s1aUZzSTRRMFR3WHhrVXNWczNzNGhVQXYzVnVpbF9qZlNkdmZVclF1Z3R0QjBBMGRESjJ3eTJfa2Nn?oc=5",
+        "source": "Law360"
+      }
+    ],
+    "bytes": 1022592,
+    "duration_seconds": 63.912
+  },
+  {
     "date": "2026-12-14",
     "title": "Air Cargo News - 14 December 2026",
     "filename": "mac-fm-2026-12-14.mp3",
