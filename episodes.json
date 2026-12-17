@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "Air Cargo News - 17 December 2026",
+    "filename": "mac-fm-2026-12-17.mp3",
+    "published_at": "2026-12-17T06:08:35.563052+01:00",
+    "description": "Today's air cargo news: Air cargo spot rates surge 32% YoY in November; Nvidia suspends AI chip shipments to China; US cargo giants target Vietnam AI export growth. Market signals show diverging trends: rising rates and volumes on key lanes contrast with modal shifts and regulatory headwinds affecting specific hubs and corridors. Copilot: Copilot Studio agent connects to 2,000+ apps through one Composio MCP connection in demonstrated workflow.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Happy birthday to Corey! Geneva today: light rain, -1 to 8 degrees, with a 15 percent chance of rain. So, what's on the air-cargo radar? Air cargo spot rates surged 32 percent year-on-year in November. That's a big jump. Signals a demand-capacity imbalance, so yields could feel pressure on trade lanes. Nvidia also suspended AI chip shipments to China. That may reduce transpacific high-value cargo volumes. Meanwhile, Atlas Air and FedEx signed MOUs with Vietnam Airlines as AI-related airfreight exports to the US quadrupled year-on-year in October. Rising demand on emerging Asia-US lanes, potentially. On Copilot Studio, one Composio MCP connection can link an agent to over 2,000 apps, including HubSpot and Xero. Useful for checking accounts across apps and sending results to a colleague in Teams without switching tools.",
+    "sources": [
+      {
+        "title": "Air cargo spot rates surge 32% YoY in November",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQkZQLWhDLVdqNnhfQlNJdlU5RU16VnFuTzdNN3RKQVhZV2VrRHBvRU5jaDVlSDh6cDgwRXFkZTg1V0JvRE5ScFRKZF9tR2N5N0VTaWdkeWZJX1RYRFVoUWY5bElXaWhhVFlxb3FRcFgzMWw2aUd5Y2FRZzRCNEFfc2tfNFp0dVloNzZBOXdZZ21HR0s0?oc=5",
+        "source": "Supply Chain Dive"
+      },
+      {
+        "title": "Nvidia suspends AI chip shipments to China",
+        "url": "https://aircargoweek.com/nvidia-to-halt-china-ai-chip-shipments/",
+        "source": "Air Cargo Week"
+      },
+      {
+        "title": "US cargo giants target Vietnam AI export growth",
+        "url": "https://theloadstar.com/us-cargo-giants-eye-vietnams-booming-ai-exports-as-local-airlines-play-catch-up/",
+        "source": "The Loadstar"
+      }
+    ],
+    "bytes": 950400,
+    "duration_seconds": 59.4
+  },
+  {
     "date": "2026-12-16",
     "title": "Air Cargo News - 16 December 2026",
     "filename": "mac-fm-2026-12-16.mp3",
