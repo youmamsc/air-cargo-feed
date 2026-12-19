@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-19",
+    "title": "Air Cargo News - 19 December 2026",
+    "filename": "mac-fm-2026-12-19.mp3",
+    "published_at": "2026-12-19T06:09:04.720664+01:00",
+    "description": "Today's air cargo news: UPS orders 20 Boeing freighters to expand global cargo network; EU-India trade deal to boost air cargo volumes; AviLease doubles revolving credit to US $3 billion. New capacity commitments, trade‑policy shifts, and regulatory adjustments are converging to reshape air cargo supply and demand dynamics. Copilot: Microsoft Copilot adds ability to reference specific files in prompts. Weather source: MeteoSwiss.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Geneva today: persistent rain, 6 to 9 degrees. So, what's on the air-cargo radar? UPS just confirmed a 20-aircraft Boeing 777 freighter order — eight 777Fs and twelve 777-8Fs. It's their first entry into the 777 fleet. That's a serious capacity injection. Long-haul supply tightens, lease rates firm up, and key trade lanes will feel the ripple. Meanwhile, the EU-India trade deal is set to shift high-value pharma and tech flows onto air, boosting Europe-India lane demand and yields. Tariff and customs changes doing the heavy lifting there. And on the finance side, AviLease doubled its revolving credit to three billion dollars with 26 banks onboard. Strong lessor appetite for freighter acquisitions — a clear vote of confidence in cargo asset values and future growth. Copilot update: you can now reference specific files in OneDrive or SharePoint directly in prompts for targeted summaries or drafts. Handy for skipping the manual search. That's your MAC FM brief — stay dry out there.",
+    "sources": [
+      {
+        "title": "UPS orders 20 Boeing freighters to expand global cargo network",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONWxLQ0JGb0c2dTNVT1BRT1M2aThSWk5ZWkRMbmpYU3VwQnVxWWR6Z2JDY1o4REV3b2NGYlhWd3ltaDZpU2JObTVUTmRlQ0w2cjQ2TjRKWDU5SEdrSXdOMHhsSVdnZThvX1VKTnZPazFBNFYzSEJVWHBXd21wYmwxM0JGN2J6cDVsZmNVYUMtTWNMWUJvdWNOZjZXN3MzUUxPVjBYcGlUQUs1V3pBT05xTlpPUDFpcEE?oc=5",
+        "source": "https://internationalfinance.com/"
+      },
+      {
+        "title": "EU-India trade deal to boost air cargo volumes",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVGNadXM5UkVLMXptY3V0VHdsQk9acWJaN0lOcjVZekhZNkFCWEtVYmQ5bFhWeXRjRms2UlVIWWN1TWdYM05pUFNhV1A5dGduYU5BaWEtU0pCT2RmYlY2SXM0czVoRm9aeVBrbTZTeV91NmtuS1VDTUw4VzJQT3BNdHlRZHNpZlpienpBUkE2MlJLZGxMNXBvenFUam9yTThlaXFz?oc=5",
+        "source": "Air Cargo News"
+      },
+      {
+        "title": "AviLease doubles revolving credit to US $3 billion",
+        "url": "https://aircargoweek.com/avilease-doubles-revolving-credit-to-us-3-billion/",
+        "source": "Air Cargo Week"
+      }
+    ],
+    "bytes": 986112,
+    "duration_seconds": 61.632
+  },
+  {
     "date": "2026-12-18",
     "title": "Air Cargo News - 18 December 2026",
     "filename": "mac-fm-2026-12-18.mp3",
