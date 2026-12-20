@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-20",
+    "title": "Air Cargo News - 20 December 2026",
+    "filename": "mac-fm-2026-12-20.mp3",
+    "published_at": "2026-12-20T06:08:38.654566+01:00",
+    "description": "Today's air cargo news: EU to Charge €3 Fee on Shein, Temu Parcels From July 2026; UPS Orders 20 Boeing 777 Freighters. Regulatory costs and fleet expansion are shaping air cargo demand and capacity dynamics. Copilot: Creator demonstrates Claude add-in for Outlook alongside Copilot comparison. Weather source: MeteoSwiss.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Geneva today: sunny spells, isolated showers, 3 to 9 degrees. So, what's on the air-cargo radar? Stephen, did you catch the EU slapping a €3 fee on Shein and Temu parcels from July 2026? That could really shake up low-value e-commerce on Asia-Europe lanes. Leonore, UPS just ordered 20 Boeing 777 freighters. That's a big capacity boost for long-haul supply-demand balance. True. It shifts the competitive positioning on key trade lanes. Now, the Copilot update: a creator's demo shows Claude add-in for Outlook alongside Copilot comparison, letting workers compare both for summarizing emails and drafting replies without opening Excel attachments. Sounds handy for quick email triage. I'll check it out after the show.",
+    "sources": [
+      {
+        "title": "EU to Charge €3 Fee on Shein, Temu Parcels From July 2026",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkY5anUyVm5TYUhPS2pLXzhKeTlOTUlMZ0V5RjUzWWJQRmpzWmZNaFhjb2drTGRPcEtPbnZMQ2JMbnpWa0xSOExtTnRnTllFVV9EWV9NMjN0U3o5Zk9yVlVSNDZfM0ZtMVZFWWRqTmQzOHNCek1CX0dPalFESnoxNmJNWlpSUFl1OG5NWk1tYTFsQdIBlwFBVV95cUxPMTZIdzNfRjk4M1hPTXZFcmpxcVVPQXd3aGFhV0ZSVjJrWlBwZW1BNmdMX3RqRDBNMXdERDhYeFVneTJJaEpaWm9LZEZheC1oOUkzcjJUV09QVE0tQlBXaEZLVmwwVEEySkV6LWhCSjJsakhwN1FfbVpxX1lsaE1Ed2txbS1WMjlnY3NxMkJSc3ROTk82Rl84?oc=5",
+        "source": "tovima.com"
+      },
+      {
+        "title": "UPS Orders 20 Boeing 777 Freighters",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE11T3VqcHRNWElybkpLaFRtSVN5NktJdzdYSE52cUNYZy1ldWR4RUVLV3lhTnZldmttZHd3dXVVRlQ0dHBEZGNNaUpuTWlxSUxWb1RnWQ?oc=5",
+        "source": "TRAICY Global"
+      }
+    ],
+    "bytes": 746880,
+    "duration_seconds": 46.68
+  },
+  {
     "date": "2026-12-19",
     "title": "Air Cargo News - 19 December 2026",
     "filename": "mac-fm-2026-12-19.mp3",
