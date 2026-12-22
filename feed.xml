@@ -20,6 +20,17 @@
   <atom:link href="https://raw.githubusercontent.com/youmamsc/air-cargo-feed/main/feed.xml" rel="self" type="application/rss+xml"/>
 
   <item>
+    <title>Air Cargo News - 22 December 2026</title>
+    <description><![CDATA[<p>Today's air cargo news: EU Deforestation Rules Take Effect in 10 Days, Impacting Air Cargo Compliance; 2026 Air Cargo Peak Season Ends with 2% Volume Decline, Shifting Rate and Capacity Outlook. Regulatory implementation and measured market volume shifts are driving immediate operational and commercial adjustments in air cargo. Copilot: Sensitivity labels changed when Copilot creates documents. Weather source: MeteoSwiss.</p><p><strong>Sources</strong></p><ul><li><a href="https://aircargoweek.com/new-eu-deforestation-regulations-on-goods-less-than-10-days-away/">EU Deforestation Rules Take Effect in 10 Days, Impacting Air Cargo Compliance</a> — Air Cargo Week</li><li><a href="https://www.aircargonews.net/data/2026/12/air-cargo-2027-peak-season-comes-to-an-end/">2026 Air Cargo Peak Season Ends with 2% Volume Decline, Shifting Rate and Capacity Outlook</a> — Air Cargo News</li></ul>]]></description>
+    <pubDate>Tue, 22 Dec 2026 06:09:15 +0100</pubDate>
+    <guid isPermaLink="true">https://raw.githubusercontent.com/youmamsc/air-cargo-feed/main/episodes/mac-fm-2026-12-22.mp3</guid>
+    <enclosure url="https://raw.githubusercontent.com/youmamsc/air-cargo-feed/main/episodes/mac-fm-2026-12-22.mp3" length="799872" type="audio/mpeg"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/youmamsc/air-cargo-feed/main/cover-v3.png"/>
+    <itunes:duration>50</itunes:duration>
+  </item>
+  <item>
     <title>Air Cargo News - 21 December 2026</title>
     <description><![CDATA[<p>No fresh, credible air-cargo developments to report today. Copilot: Work IQ context enhancements now available for agents. Weather source: MeteoSwiss.</p>]]></description>
     <pubDate>Mon, 21 Dec 2026 06:08:34 +0100</pubDate>
