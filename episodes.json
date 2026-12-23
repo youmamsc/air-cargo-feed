@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-23",
+    "title": "Air Cargo News - 23 December 2026",
+    "filename": "mac-fm-2026-12-23.mp3",
+    "published_at": "2026-12-23T06:09:26.119900+01:00",
+    "description": "Today's air cargo news: 2026 air cargo peak season ends as volumes fall 2% while rates edge up; DHL Express doubles SAF One supply deal to 50,000 tonnes per year; MSC Zephyr Asia-Europe service adds West Africa calls via Cape from February. End-of-peak volume softening, new fuel commitments, and ocean network rerouting are reshaping near-term capacity and cost dynamics. Copilot: New Outlook actions in Agent Builder: expected behavior for Copilot Chat users?. Weather source: MeteoSwiss.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. A chilly, partly cloudy one in Geneva, 2 to 7 degrees. So, what's on the air-cargo radar? Peak season's wrapped. Chargeable weight fell 2 percent in the week to 7 December, but pricing still inched up. Volumes down, rates up — that's a strange mix heading into Q1. And DHL Express doubled its SAF One deal, from 25,000 to 50,000 tonnes a year over ten years. Bigger green commitment, but that's a cost line to watch on freight pricing. Last one: MSC's Zephyr service becomes Asia-Europe-West Africa from February, routing via the Cape instead of Suez. Longer transit, more capacity tied up — could nudge some shippers toward air. Quick Copilot note: Agent Builder now has Outlook actions, so Copilot Chat users can automate sending, scheduling and organising email. Fewer manual steps in the inbox. That's it from us — have a good one.",
+    "sources": [
+      {
+        "title": "2026 air cargo peak season ends as volumes fall 2% while rates edge up",
+        "url": "https://aircargoweek.com/peak-season-end-sees-volume-retreat-while-rates-inch-higher/",
+        "source": "Air Cargo Week"
+      },
+      {
+        "title": "DHL Express doubles SAF One supply deal to 50,000 tonnes per year",
+        "url": "https://www.aircargonews.net/environment/2026/12/dhl-express-expands-agreement-with-saf-one/",
+        "source": "Air Cargo News"
+      },
+      {
+        "title": "MSC Zephyr Asia-Europe service adds West Africa calls via Cape from February",
+        "url": "https://theloadstar.com/mscs-zephyr-service-to-become-asia-europe-west-africa-string/",
+        "source": "The Loadstar"
+      }
+    ],
+    "bytes": 847872,
+    "duration_seconds": 52.992
+  },
+  {
     "date": "2026-12-22",
     "title": "Air Cargo News - 22 December 2026",
     "filename": "mac-fm-2026-12-22.mp3",
