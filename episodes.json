@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-24",
+    "title": "Air Cargo News - 24 December 2026",
+    "filename": "mac-fm-2026-12-24.mp3",
+    "published_at": "2026-12-24T06:09:03.196311+01:00",
+    "description": "Today's air cargo news: EU parcel charge halves China-Europe e-commerce air volumes, freighter cuts follow; UPS and FedEx secure additional Hong Kong air traffic rights; Cathay Cargo reports 8% volume growth in first 11 months of 2026. EU parcel charges are reshaping Asia-Europe e-commerce airfreight volumes and capacity, while integrator rights and carrier volume data point to continued Asia-Pacific demand. Copilot: Creator demonstrates voice-controlled SharePoint setup using OpenAI Skydive in ChatGPT desktop app. Weather source: MeteoSwiss.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Partly cloudy in Geneva, one to nine degrees. So, what's on the air-cargo radar? First up, China-Europe e-commerce air volumes dropped almost fifty percent after the EU's three-euro charge on low-value imports. That's a big swing. And the knock-on? Freighter capacity cuts at Budapest, Madrid and Liège. Could push deployment toward North America and shift Asia-Europe rates. Next, UPS and FedEx picked up extra Hong Kong air traffic rights. More integrator capacity on Asia-North America lanes, then. That likely means tighter competition and pressure on rates. And Cathay Cargo reported eight percent volume growth in the first eleven months of 2026, though November was only up zero point two percent. Sustained Asia-Pacific demand, but the November number is worth watching. Now the Copilot update? A creator built a SharePoint contract site by voice, with OpenAI Skydive in the ChatGPT desktop app doing the clicks and typing. Handy for setup, though architecture still needs a human.",
+    "sources": [
+      {
+        "title": "EU parcel charge halves China-Europe e-commerce air volumes, freighter cuts follow",
+        "url": "https://aircargoweek.com/europes-e-commerce-drop-leaves-airfreight-capacity-searching-for-new-markets/",
+        "source": "Air Cargo Week"
+      },
+      {
+        "title": "UPS and FedEx secure additional Hong Kong air traffic rights",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbkxQQThORGxlbmlzaGJVWm5GVjJzVUVGSDVXQzE3WmZqYzVkcWlzZ0ZuUnpnd05OZ25KcWhONkZQY0l1ZDFZVExtTlNReXpPajZEY1F1V2dXSXZkOHhHcnROYUF2b1ZUajhfc1lyWm1Gd2tjZWJEQWljU0dwQUhUX2VNUWxxVHBYOUk4dFNWRms3QXNzMUE?oc=5",
+        "source": "FreightWaves"
+      },
+      {
+        "title": "Cathay Cargo reports 8% volume growth in first 11 months of 2026",
+        "url": "https://aircargoweek.com/cathay-cargo-sees-8-percent-volume-uplift-in-first-11-months-of-2026/",
+        "source": "Air Cargo Week"
+      }
+    ],
+    "bytes": 971136,
+    "duration_seconds": 60.696
+  },
+  {
     "date": "2026-12-23",
     "title": "Air Cargo News - 23 December 2026",
     "filename": "mac-fm-2026-12-23.mp3",
