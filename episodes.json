@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-25",
+    "title": "Air Cargo News - 25 December 2026",
+    "filename": "mac-fm-2026-12-25.mp3",
+    "published_at": "2026-12-25T06:08:40.456165+01:00",
+    "description": "Today's air cargo news: Korean Air Cargo Import Delays Reach Up to 23 Hours; Global Air Cargo Prices Rise 32% as Demand Growth Slows; Etihad Cargo Returns A330 Freighter to Service to Ease 777F Pressure. Today's stories point to operational strain at a major Asian hub, a widening gap between elevated air cargo prices and slowing demand, and renewed freighter capacity entering Gulf networks. Copilot: Copilot Chat: New experience removes Cloud agent from legacy chat. Weather source: MeteoSwiss.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Geneva today: mostly sunny, 3 to 9 degrees. Korean Air Cargo import delays are leaving shipments waiting up to 23 hours. That could disrupt transfer connectivity and downstream cargo flows on Europe-Asia lanes. Meanwhile, global air cargo prices rose 32% while demand growth slowed. That divergence signals a supply-demand imbalance that could sustain elevated yields. Etihad Cargo is bringing back an Airbus A330-200 converted freighter capable of carrying up to 60 tonnes. The added capacity may increase available lift on Etihad's network, potentially affecting rate competition on Gulf trade lanes. On Copilot Chat, the new experience removes the Cloud agent from legacy chat. Workers will see a cleaner chat interface across Teams, Outlook and other Microsoft 365 tools.",
+    "sources": [
+      {
+        "title": "Korean Air Cargo Import Delays Reach Up to 23 Hours",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WUTVrVjJLcGloYVpmeGtYVWlRNVBFUU1ERFZmNU1EOGdnX2pJUDNFQTYxOF9hQkVGTFpWVzY1aGVjclZZemhqSXFiLUdOY1FXY3dN?oc=5",
+        "source": "매일경제"
+      },
+      {
+        "title": "Global Air Cargo Prices Rise 32% as Demand Growth Slows",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LZmdFWVZwR0dhb0xCaHUydXEzUUtReWY5d2diaVN6aFJMd2d2c1JyUC1OSmJpX0dNcXhfY0JDaFkxUkV2LWgtMmVublduNzVpbUhqdjVTRVctYk0?oc=5",
+        "source": "Anadolu Ajansı"
+      },
+      {
+        "title": "Etihad Cargo Returns A330 Freighter to Service to Ease 777F Pressure",
+        "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOTld4UGZIYl9tMFVqZ3FMRzNFRXRRQVhiRDZ1LTNkeUtuVkJsVW1QeDBtRm1wU2oyeW8zbWltMlU5Y1lSSFcydndDRTE5MGdkQzdsSEpKeDRzSXVvWXVwMHNfWS1CcTNLX2hsSmxOV1ZadklXQzg4RXJjY0RXaG1JNlF1TzJKNmRTWTVSLUt2SmNidWMyVnk1aUMwNFhkVml1U1QtV2RPZk8wVUhUdWdiYzAwNzZQeno4c1JQenhzbFVuOXZJZzZnWEN3bFRKQU9oUlpuMWR4bzRmQ1BjYW41bG1RZ2h0QTM2TkhGTFgwWUsyREZOS3FhaGM5R29Hd1FUS29kaVFSNVRBUWhldGF3eC0zSDRlLWFrMmRwSXlBaGxsSFkyZmRoOG95bFZIMDcwWUF5N1I4SV9XTnU5bzNxMFBsVE9IUFFRMTctcGNHVmVVTHBMb0pfQkEtbXRLUkh6Njg5ODVPUDRJZw?oc=5",
+        "source": "Air Journal"
+      }
+    ],
+    "bytes": 804096,
+    "duration_seconds": 50.256
+  },
+  {
     "date": "2026-12-24",
     "title": "Air Cargo News - 24 December 2026",
     "filename": "mac-fm-2026-12-24.mp3",
