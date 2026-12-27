@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-27",
+    "title": "Air Cargo News - 27 December 2026",
+    "filename": "mac-fm-2026-12-27.mp3",
+    "published_at": "2026-12-27T06:08:41.903344+01:00",
+    "description": "Today's air cargo news: Atlas Air JV Opens Heavy Maintenance Hangar at Incheon Airport; Paris CDG New Night Rules Could Restrict Older Freighters by 2030; FedEx to Acquire 16 Boeing Freighters. Today's developments point to expanding cargo infrastructure and capacity, alongside new regulatory constraints at a major European hub. Copilot: Copilot Chat displays an error for prompts lacking a slash command. Weather source: MeteoSwiss.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Geneva today: intermittent rain, 3 to 8 degrees. So, what's on the air-cargo radar? Atlas Air's joint venture opened a heavy maintenance hangar at Incheon airport. That could support freighter availability and fleet utilization on Asia-Pacific and Europe-Asia lanes. Paris CDG introduced new night rules that could push older freighters out by 2030. That may reduce night freighter capacity at a major European cargo gateway. FedEx will acquire 16 Boeing freighters. That adds dedicated freighter capacity and could influence global supply-demand balance. On Copilot Chat, Microsoft shows an error when a prompt is submitted without a slash command. If you see that error, check your prompt includes the expected slash command before retrying.",
+    "sources": [
+      {
+        "title": "Atlas Air JV Opens Heavy Maintenance Hangar at Incheon Airport",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdm55c2tyQUZHdFN0OU40WVZKNUc4T1VlZ1JTTm1mNlJ1c1ZyUW5sSmFqb3pqQ1ZDLWRKWjktdWMzeDQ5YzRMYmFMZ0FVZjhYT1Fod3FhLTJhUkoxYlFRamNrZ0d4V0gzT0IweHdEWUotbnFfSkpNcmtNNmVmRDdSbmtENEJOVXV5T1BONXN3RkhjcHVoSFF5dkhpdWZxcHpzWnVISUtkY3pYcnVkdmNpMXF4ODhndlhQbHJmblFYSkFLcWlf?oc=5",
+        "source": "Korea JoongAng Daily"
+      },
+      {
+        "title": "Paris CDG New Night Rules Could Restrict Older Freighters by 2030",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbVA0THQzQkh5azdHcncyQ2JsbFE4VERrdDJjQk1nQmUwRlZnbUNQUDYxOXJLdmQxTF9Wa21fd1lFNkt4Y3RyaUVNVnMyVDZ2LVJEb0VyY2RyRGpqRzZ5b3lXZzJvTTZxSFl5Nk9qaENadDhjd3R3eHV6MlNHOWhqYjlXRzdnRHVPdnNzRFRZcjVWdFdQUHpxa01xRU1nZmJCbjlpdGRB?oc=5",
+        "source": "AeroXplorer"
+      },
+      {
+        "title": "FedEx to Acquire 16 Boeing Freighters",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY1Utc0MzcDBTVkNGRkdna2stNEg2a1Vrd0I0VGYtaDhxVGhUX2piUW04TzhMNmtDUGVRREpLWDNpelNHV1VUNGJfSW5yaDd1cDBHRHVIUS1JdjUxRGhYenVnUW5SZzZub1hCajJpR2JNc29tYmJTY3RTZXFROXNibTJGTXdNeDlpVXUwVHItZmJHRWVkVzAtOQ?oc=5",
+        "source": "Aerospace Manufacturing and Design"
+      }
+    ],
+    "bytes": 677760,
+    "duration_seconds": 42.36
+  },
+  {
     "date": "2026-12-26",
     "title": "Air Cargo News - 26 December 2026",
     "filename": "mac-fm-2026-12-26.mp3",
