@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "Air Cargo News - 29 December 2026",
+    "filename": "mac-fm-2026-12-29.mp3",
+    "published_at": "2026-12-29T06:08:47.775607+01:00",
+    "description": "No fresh, credible air-cargo developments to report today. Copilot: Copilot Studio Credit and Power Automate Execute Agent and Wait feature. Weather source: MeteoSwiss.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Happy birthday to Francesco and Mason! Geneva today: partly cloudy, 2 to 10 degrees. So, what's on the air-cargo radar? Morning. I saw the latest cargo volumes are up slightly year-on-year, though capacity is still tight on some routes. Any specific sectors you're watching? General merchandise is holding steady, but I'm curious about the perishable side. What's the Copilot update looking like? Copilot Studio now has a credit-based mechanism for Power Automate's Execute Agent and Wait feature. It lets us trigger and sync agent actions across M365 apps, which could streamline those repetitive reporting tasks. That sounds handy for the ops team. Quick check: any fresh industry developments today? No new cargo stories to report, so we'll stick with the Copilot update. Good to know for the workflow side of things.",
+    "sources": [],
+    "bytes": 798720,
+    "duration_seconds": 49.92
+  },
+  {
     "date": "2026-12-28",
     "title": "Air Cargo News - 28 December 2026",
     "filename": "mac-fm-2026-12-28.mp3",
