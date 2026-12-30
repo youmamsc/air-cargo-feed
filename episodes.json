@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-30",
+    "title": "Air Cargo News - 30 December 2026",
+    "filename": "mac-fm-2026-12-30.mp3",
+    "published_at": "2026-12-30T06:08:51.764768+01:00",
+    "description": "Today's air cargo news: Carriers Extend Saudi Flight Suspensions Through March 2027; Navi Mumbai Airport Handles Nearly 45,000 Tonnes in First Year; Adani Abandons Plan to Move Foreign Airlines from Mumbai to Navi Mumbai. Middle East disruptions and Indian airport network changes are reshaping capacity and routing options on Europe-Asia and India trade lanes. Copilot: Build a custom Copilot agent for staff handbook using SharePoint content. Weather source: MeteoSwiss.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Geneva today: overcast and dry, 1 to 8 degrees. So, what's on the air-cargo radar? I'm Leonore. First up, carriers extending Saudi suspensions through March 2027. Etihad, KLM, Cathay Pacific, British Airways and IndiGo all pulling back, affecting Riyadh and Dammam. That removes belly and freighter capacity on Europe-Middle East and Asia-Middle East lanes. Tight routing options, indeed. Second story: Navi Mumbai hit nearly 45,000 tonnes of cargo in its first year. Opened December 2025, now recording 44,947 metric tonnes with international belly cargo and dedicated freighter ops. Interesting shift. Third story: Adani abandoning the plan to move 12 foreign airlines from Mumbai to Navi Mumbai from April 2027. Chief minister intervened, keeping international capacity at Mumbai for now. Slot availability and congestion risks, noted. Leonore, any Copilot update? Yes. Build a custom Copilot agent for the staff handbook using SharePoint content. Ask it for HR steps or site service quotes and it can generate Excel workbooks directly from existing SharePoint docs. Handy. That's MAC FM. Stay sharp, colleagues.",
+    "sources": [
+      {
+        "title": "Carriers Extend Saudi Flight Suspensions Through March 2027",
+        "url": "https://aircargoweek.com/airlines-extend-saudi-suspensions-disruption/",
+        "source": "Air Cargo Week"
+      },
+      {
+        "title": "Navi Mumbai Airport Handles Nearly 45,000 Tonnes in First Year",
+        "url": "https://aircargoweek.com/navi-mumbai-reaches-almost-45000-tonnes-in-first-year-of-operations/",
+        "source": "Air Cargo Week"
+      },
+      {
+        "title": "Adani Abandons Plan to Move Foreign Airlines from Mumbai to Navi Mumbai",
+        "url": "https://aircargoweek.com/adani-abandons-plan-to-move-foreign-airlines/",
+        "source": "Air Cargo Week"
+      }
+    ],
+    "bytes": 1276416,
+    "duration_seconds": 79.776
+  },
+  {
     "date": "2026-12-29",
     "title": "Air Cargo News - 29 December 2026",
     "filename": "mac-fm-2026-12-29.mp3",
