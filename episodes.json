@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "Air Cargo News - 31 December 2026",
+    "filename": "mac-fm-2026-12-31.mp3",
+    "published_at": "2026-12-31T06:09:08.119951+01:00",
+    "description": "Today's air cargo news: Air India launches first dedicated domestic pharma cargo product; Global airfreight rates fall 11% as peak season ends. Post-peak rate softening and targeted product expansion highlight divergent demand signals across air cargo markets. Copilot: Microsoft Community Hub publishes Microsoft 365 Copilot Retrieval API item. Weather source: MeteoSwiss.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Cloudy with some showers in Geneva, five to nine degrees. So, what's on the air-cargo radar? First up, Air India has launched Pharma Domestic, a dedicated domestic cargo product for pharmaceuticals, vaccines and healthcare shipments. First Indian carrier to do that domestically, right? That could add specialized capacity and competition in India's pharma airfreight. Potentially affecting yields and service standards on those lanes. And second, global airfreight rates fell eleven percent as peak season ended. That signals easing demand-capacity tightness, which could pressure yields and mean adjusting capacity deployment for Q1 2027. On the Copilot side, a Microsoft Community Hub item on the Microsoft 365 Copilot Retrieval API is out. Worth a look to see how it may help find information across Microsoft 365 tools. Good one to review. That's the radar for today.",
+    "sources": [
+      {
+        "title": "Air India launches first dedicated domestic pharma cargo product",
+        "url": "https://aircargoweek.com/air-india-first-pharma/",
+        "source": "Air Cargo Week"
+      },
+      {
+        "title": "Global airfreight rates fall 11% as peak season ends",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uVnd0dVg4eEk5T2szUk5WSlpzcy1fWDVEcGRmNmNydUFVbDJrNlRqYjJHVEI4YnkweFVSZ2Nua0lFci12QkVuTGU5THNZcGFLamtUY0t5dk9KNVRrcTZkYlQyYjZzUk94Wmx2TmRuVFUzWFZTUFJPY2s0UQ?oc=5",
+        "source": "Air Cargo Week"
+      }
+    ],
+    "bytes": 846720,
+    "duration_seconds": 52.92
+  },
+  {
     "date": "2026-12-30",
     "title": "Air Cargo News - 30 December 2026",
     "filename": "mac-fm-2026-12-30.mp3",
