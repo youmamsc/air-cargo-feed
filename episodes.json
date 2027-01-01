@@ -1,5 +1,32 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "Air Cargo News - 01 January 2027",
+    "filename": "mac-fm-2027-01-01.mp3",
+    "published_at": "2027-01-01T06:08:30.895206+01:00",
+    "description": "Today's air cargo news: Houthis Begin Mining Southern Red Sea Shipping Lanes, Coalition Says; Tanker Explosion Off Oman Prompts UK Maritime Warning Near Strait of Hormuz; Türkiye-Ukraine Tariff Reductions Take Effect Today. New-year geopolitical and trade developments are shifting risk, fuel costs, and lane-level trade flows relevant to air cargo. Copilot: Everyday Copilot: Practical Applications in Microsoft 365. Weather source: MeteoSwiss.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Geneva today: persistent rain, 4 to 7 degrees. So, what's on the air-cargo radar? A coalition reports Houthis have begun mining southern Red Sea shipping lanes. That could push more time-sensitive cargo from ocean to air. A tanker explosion off Oman prompted a UK maritime warning near the Strait of Hormuz. That might spike jet-fuel prices and war-risk premiums. Tariff reductions between Türkiye and Ukraine take effect today. That could alter trade volumes and air-cargo demand on that lane. Switching gears: Microsoft demonstrated practical Copilot use cases across Microsoft 365 tools during a virtual event. Workers can use Copilot in Teams, Excel, PowerPoint, Word, Outlook, SharePoint and other tools to streamline daily tasks like drafting, data analysis, and content creation.",
+    "sources": [
+      {
+        "title": "Houthis Begin Mining Southern Red Sea Shipping Lanes, Coalition Says",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbTNSN0ZYd1ZTRFNxVlJMek9UWlB3Yk1BckRYMnhpTFQxVTFqVlJ6dFM2eVdpbGNkaldpM3BRRHlZVjdRMGx3d3lFOVlGV2w2NUpnc3pqcHRpZ3psRnZPbXgzRDhjWEgtMkh0ejJtSV8wZUdKVWJvZEVIMnNrYTRQY3g2MFBzbUpkLV91dWNMZlpCNFVpelBKX2NDdWdTblRLai1tRkNVZWFRcHZFdExDdA?oc=5",
+        "source": "The Defense Post"
+      },
+      {
+        "title": "Tanker Explosion Off Oman Prompts UK Maritime Warning Near Strait of Hormuz",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSTFzLWtGWmJhd3JFeFNZck9LekNHOWZNaFk2Yk9JS3B4YWtGSl9Nb09UMllSTGM0bWFPRmpBbHFrZWxYNnFXbVJWWjk5TVhERGZHa0ZNSkRSem5fTEZ4Qk5ibUxKejVYQVBXbndkbVAxQmo5TC1fTUx5YmlKYW1BZ3FYYldVeEJwM1R4eG1FbGdEbHdSSnV0THRNdFBKbHJpSnZRZlhOaTNkQUJ5Ry1RVTZtSVA4MC1Qb2dNRklocDlsbmdNTnZvMnI1SjdGQkHSAeQBQVVfeXFMUFJwazdWaDVxUWVRQTNyQTFibHFFQ1JMLTJBVXZVUVN6OTFmbUVocmVORWRpZThET28tUU0wanRzMDczeEF2cGc4NDdMcldJdWhRY18yazBZS1hmUnZQQ1g1dWxRaTdNUnM3TEphM3pCSVpNYkp6ZUdNd2dwdFlDUk91bVZjenNBVDh1RW9OOUhzRHQ4cVZIcUsyVm9jUDNMVXF5STB6MlhhVkh4Nzc5V3ZuaDVFaTI0YTI0R2xoQ3RTWXJNeTdtZFpsdkZSTElBenZGNlJvVWNVZnB3Mnc2aHFrel9F?oc=5",
+        "source": "Gulf News"
+      },
+      {
+        "title": "Türkiye-Ukraine Tariff Reductions Take Effect Today",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZjh2elRnQWprUnFUV3ltai11QlJ6WVJDaURTT3RkVjFYU3JLWUVTV1Rmc3FRNlAydDFXUGxyNG9ocm5zM3d4LXpfcU1zd3pjcWU1SzFlcktnbmF3N0drSDVPaDhDYzVlcUlrQlp0SVdIMnNQa1JvS0lOMklPY21mSlF5YU83RkNlckVYZjM0OEFYeVI4S3ZMeEtqbWFZdXJaM2dFbW9XYlJTZFRIOG91aUR3?oc=5",
+        "source": "SteelRadar"
+      }
+    ],
+    "bytes": 769152,
+    "duration_seconds": 48.072
+  },
+  {
     "date": "2026-12-31",
     "title": "Air Cargo News - 31 December 2026",
     "filename": "mac-fm-2026-12-31.mp3",
