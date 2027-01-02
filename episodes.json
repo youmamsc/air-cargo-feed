@@ -1,5 +1,32 @@
 [
   {
+    "date": "2027-01-02",
+    "title": "Air Cargo News - 02 January 2027",
+    "filename": "mac-fm-2027-01-02.mp3",
+    "published_at": "2027-01-02T06:08:49.031892+01:00",
+    "description": "Today's air cargo news: Bahrain Intercepts Iranian Air Attacks, Raising Gulf Airspace Risk; US Strikes Iranian Island in Hormuz With GBU-43 Bomb; Panama Canal Cuts Transits as El Nino Drought Deepens. Simultaneous Gulf military escalation and Panama Canal constraints are creating dual upward pressure on air-cargo demand, rates, and operational risk. Copilot: Copilot Skills Can Include Python Scripts for Automated Audits. Weather source: MeteoSwiss.",
+    "transcript": "Hello MAC Fellas, Stephen here with Leonore. Geneva today: intermittent rain, 1 to 7 degrees. So, what's on the air-cargo radar? Bahrain just claimed they intercepted Iranian air attacks, signalling a sharp escalation in Gulf military activity. That could force rerouting away from Gulf corridors and push up war-risk premiums. And the US dropped a GBU-43 bomb on an Iranian island in the Hormuz chokepoint. Immediate fuel-price risk and potential air-corridor closures are on the table. The Panama Canal is limiting transits due to El Nino drought. That's shifting time-sensitive freight from ocean to air, which is cranking up demand and rate pressure on our US-Asia and Europe-Asia lanes. No fresh industry developments, so let's pivot to the Copilot update. A YouTube demo shows Copilot Agent Builder skills can package Python scripts to audit SharePoint document libraries and generate HTML reports. That's useful for knowledge workers. Agents could automate repetitive checks like Copilot readiness audits, producing consistent reports without manual scripting each time. Exactly. Consistent reports, no manual scripting. Back to you, Leonore.",
+    "sources": [
+      {
+        "title": "Bahrain Intercepts Iranian Air Attacks, Raising Gulf Airspace Risk",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM2lWcElYOWRBc0NvSENnRERoV0FfbzZ6c1ZDMDhXMktuVGFYTGtKbFUycVZPT1NNUG1tRVBfdmtkWjY3dU5WeENCbUZEbHdLaWp3UnMxaVctWjBuZi1MaTNDcURHaEg5SnNwMzVPN2tlS1YyaTJwbzFWWWlUTkVxUDl2RVJuQ3VJYjFxS3lrdEk3bjJWcTVIemZONTBOX0R1Z1FWV2JKN0V5T2l4RDRnUlJB?oc=5",
+        "source": "scanx.trade"
+      },
+      {
+        "title": "US Strikes Iranian Island in Hormuz With GBU-43 Bomb",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTGxfZnFrYll5TFA3ZUhQVGFCTXFXTHR4cDMxeXIwSkZxbkt5YkFOQW5zc0JZQm9hVFd5TEJkRFNEVC04NWgxTGlDdUZJR1BJNmNzUVV5ckctdFFndTZJVTdCN04wZkFBc2VQUnR4djVybWd2Tm1UN05Vejd3RnVkTklxUF9TM0h3c09LTGVzelFGSXpueU12OUNLeGQ1LXJ2UEdldkpKVm5ORUpxUWc3Yl9tcFliTENTMDBsWmNtUWRYamhlakJWam1Wcm1DM1XSAeIBQVVfeXFMTjY2NEYxbHFuUDIwNTNpQWpIa2RLN0pEWFdRcnlETEQ2NDIzZjdxbThWXzZ0eDI1RTB2akw0TDUtZHZWU1RpeGUtQlg1ZDNCQUZKLVNIUFdPV2g0RDBQTFV4ejV0ZlJ6M2pKTkJxRjRaa0xwb2lJQ2VuSWFMZVJCN1B3WWZlMmJzOG9HU3F6ck5MY2dFNm94TkZMT3dkbllBSzhuYTdmS0tkU01CcWRhTFFHRjZleGxydXprQWxBV21iT2Z3SjBDUjNDbUIwczZsSWI3N2NGTFMtVkU0MUNSd2tnQQ?oc=5",
+        "source": "Gulf News"
+      },
+      {
+        "title": "Panama Canal Cuts Transits as El Nino Drought Deepens",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUHpyaEtqSDBhc0tpclBEQy12dnBLYzFDdDlINDVFLTVhS2tyYlFvd1U4WExoeUo3Mjl5b2p6QVM2eUxYSkFPRTRrVmVvd3hjbG9hN3R1S01tTlhoTDY0Z2RYSVdfbV91U0xKRi1lT1RHYnNqQlR2eExlV0JoYzhkZTdJaVk1N2J6blFUZkJ6MHlwT29jdGtZYnZieWRkcGduVFp6Vkp0Z0k0cERnUGNR?oc=5",
+        "source": "India Shipping News"
+      }
+    ],
+    "bytes": 1011456,
+    "duration_seconds": 63.216
+  },
+  {
     "date": "2027-01-01",
     "title": "Air Cargo News - 01 January 2027",
     "filename": "mac-fm-2027-01-01.mp3",
